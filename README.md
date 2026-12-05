@@ -11,3 +11,5 @@ SHA-256 fingerprints of unpublished work by Max Guillabert, recorded here to dat
 | 5 December 2026, 03:17 ET | Document A, revision 2, appendix (archive) | `ea2a7ea88549af4b7d4ca721bd4d61d13cb5d294093e6975a58b1792907f2d39` |
 | 5 December 2026, 14:21 ET | Document B (PDF) | `fb78a31afb00072cd1d5b84fb3498266a5c6392b44eac1e629246ab538953e1c` |
 | 5 December 2026, 14:21 ET | Document B (source) | `972aab5c679ce8926ecde2697f20c5e72484af7b39277f2009d8cd2487288a01` |
+| 5 December 2026, 15:30 ET | Document B, revision 2 (PDF) | `a2d76125b72a8f2525f15d53ccafb1642c554476f45676980f12756319e496ed` |
+| 5 December 2026, 15:30 ET | Document B, revision 2 (source) | `4db45f387c8434ab64532cb637c80425418247f5d70fad59d3f0285c654463c6` |
